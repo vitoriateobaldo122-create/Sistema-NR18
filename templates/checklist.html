@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Checklist NR18</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<h1 class="text-center mb-4">
+    Checklist de Inspeção NR-18
+</h1>
+
+<form action="/resultado" method="post">
+
+    <input type="hidden" name="obra" value="{{ obra }}">
+    <input type="hidden" name="responsavel" value="{{ responsavel }}">
+    <input type="hidden" name="data" value="{{ data }}">
+
+<div class="card p-4 shadow">
+
+<h3 class="text-primary">
+    Trabalho em Altura
+</h3>
+
+<h5>1 - Existe guarda-corpo nos andaimes?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="guarda_corpo" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="guarda_corpo" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="guarda_corpo" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>2 - Há linha de vida instalada?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="linha_de_vida" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="linha_de_vida" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="linha_de_vida" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>3 - Os trabalhadores utilizam cinturão de segurança?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="cinturao" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="cinturao" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="cinturao" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>4 - Existem pontos de ancoragem adequados?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="ancoragem" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="ancoragem" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="ancoragem" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h3 class="text-primary">
+    Andaimes
+</h3>
+
+<h5>5 - Os andaimes estão nivelados?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="andaime_nivelado" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="andaime_nivelado" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="andaime_nivelado" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>6 - Os andaimes possuem rodapé?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="rodape" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="rodape" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="rodape" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h3 class="text-primary">
+    EPIs
+</h3>
+
+<h5>7 - Os trabalhadores utilizam capacete?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="capacete" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="capacete" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="capacete" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>8 - Os trabalhadores utilizam botina de segurança?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="botina" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="botina" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="botina" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>9 - Os trabalhadores utilizam óculos de proteção?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="oculos" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="oculos" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="oculos" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>10 - Os trabalhadores utilizam luvas adequadas?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="luvas" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="luvas" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="luvas" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h3 class="text-primary">
+    Instalações Elétricas
+</h3>
+
+<h5>11 - Os quadros elétricos estão identificados?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="quadro_eletrico" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="quadro_eletrico" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="quadro_eletrico" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>12 - A fiação elétrica está protegida?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="fiacao" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="fiacao" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="fiacao" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>13 - Existe aterramento adequado?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="aterramento" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="aterramento" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="aterramento" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>14 - As extensões elétricas estão em bom estado?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="extensoes" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="extensoes" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="extensoes" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h3 class="text-primary">
+    Prevenção de Incêndio
+</h3>
+
+<h5>15 - Existem extintores disponíveis?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="extintores" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="extintores" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="extintores" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>16 - Os extintores estão sinalizados?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="sinalizacao_extintores" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="sinalizacao_extintores" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="sinalizacao_extintores" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>17 - Os extintores estão dentro da validade?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="validade_extintores" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="validade_extintores" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="validade_extintores" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h3 class="text-primary">
+    Organização do Canteiro
+</h3>
+
+<h5>18 - Os materiais estão organizados?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="materiais" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="materiais" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="materiais" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>19 - Os corredores estão livres para circulação?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="corredores" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="corredores" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="corredores" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>20 - Há limpeza adequada no canteiro?</h5>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="limpeza" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="limpeza" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="limpeza" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h3 class="text-primary">
+    Sinalização
+</h3>
+
+<h5>21 - As áreas de risco estão devidamente sinalizadas?</h5>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="areas_risco" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="areas_risco" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="areas_risco" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>22 - As rotas de fuga estão identificadas?</h5>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="rotas_fuga" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="rotas_fuga" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="rotas_fuga" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<h5>23 - Existem placas obrigatórias de segurança visíveis?</h5>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="placas_seguranca" value="conforme">
+    <label class="form-check-label">Conforme</label>
+</div>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="placas_seguranca" value="nao_conforme">
+    <label class="form-check-label">Não Conforme</label>
+</div>
+
+<div class="form-check">
+    <input class="form-check-input" type="radio" name="placas_seguranca" value="nao_aplicavel">
+    <label class="form-check-label">Não Aplicável</label>
+</div>
+
+<hr class="my-4">
+
+<button type="submit" class="btn btn-success w-100">
+    Salvar Checklist
+</button>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
